@@ -1,0 +1,22 @@
+﻿# Secrets
+.env
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Logs and generated files
+logs/
+*.log
+
+# Raw and generated datasets
+data/raw/
+data/processed/
+data/features/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
